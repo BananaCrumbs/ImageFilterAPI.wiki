@@ -34,3 +34,5 @@ npm i #or use yarn if you prefer
 
 ## Congrats!
 If you got no errors, you're ready to move on to the [configuration](https://github.com/BananaCrumbs/ImageFilterAPI/wiki/Configuration) page!
+
+If you do have errors, feel free to [create an issue](https://github.com/BananaCrumbs/ImageFilterAPI/issues) or [ask on discussions](https://github.com/BananaCrumbs/ImageFilterAPI/discussions)
