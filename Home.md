@@ -1,3 +1,3 @@
 Welcome to the ImageFilterAPI wiki!
 
-Please click one of the pages on the right.
+To start, visit the Setup page on the right-side of the screen.
