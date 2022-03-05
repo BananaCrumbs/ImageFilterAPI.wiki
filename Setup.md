@@ -30,10 +30,7 @@ After that, install the dependencies to build the project and compile:
 ```
 # install typescript
 npm i #or use yarn if you prefer
-
-# compile
-./node_modules/typescript/bin/tsc
 ```
 
 ## Congrats!
-If you got no errors using `tsc`, you're ready to move on to the [configuration](https://github.com/BananaCrumbs/ImageFilterAPI/wiki/Configuration) page!
+If you got no errors, you're ready to move on to the [configuration](https://github.com/BananaCrumbs/ImageFilterAPI/wiki/Configuration) page!
