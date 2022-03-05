@@ -1,6 +1,6 @@
 # Setting up the API on your machine
 
-### Note: while this *could* run on Windows, it has not been tested.  Please use WSL if you are on Windows.
+<h3>Note: while this *could* run on Windows, it has not been tested.  Please use WSL if you are on Windows.</h3>
 
 ## Installing the dependencies
 
