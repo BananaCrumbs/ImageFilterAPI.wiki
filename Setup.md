@@ -36,4 +36,4 @@ npm i #or use yarn if you prefer
 ```
 
 ## Congrats!
-If you got no errors using `tsc`, you're ready to move on to the [configuration](https://github.com/BananaCrumbs/ImageFilterAPI/wiki/configuration) page!
+If you got no errors using `tsc`, you're ready to move on to the [configuration](https://github.com/BananaCrumbs/ImageFilterAPI/wiki/Configuration) page!
