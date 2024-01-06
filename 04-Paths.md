@@ -1,6 +1,6 @@
 Here is a list of paths and their parameters.
 
-Note: all image data is sent in the body as a POST request to the server, and the parameters are query strings (such as `http://localhost:8080/image/deepfry?modulation_a=50&embossity=2.5`).  Unset parameters will be filled in with a default value.
+**__Note: all image data is sent in the body as a POST request to the server__**, and the parameters are query strings (such as `http://localhost:8080/image/deepfry?modulation_a=50&embossity=2.5`).  Unset parameters will be filled in with a default value.
 
 - Blur
   - Path: /image/blur
